@@ -241,7 +241,11 @@ const FR: Messages = {
       "Ingénieur chez Amadeus, j'ai occupé des responsabilités techniques et " +
       "managériales au sein d'équipes internationales. J'ai contribué à résoudre des " +
       "défis complexes, encadré et formé de nombreux collaborateurs, tout en cultivant " +
-      "un esprit d'entraide, de transmission des connaissances et de réussite collective.",
+      "un esprit d'entraide, de transmission des connaissances et de réussite collective. " +
+      "Je suis aussi quelqu'un de très manuel, qui adore résoudre les petits problèmes de " +
+      "la vie de tous les jours. J'aime beaucoup aider les personnes en difficulté avec " +
+      "l'informatique, mais aussi avec les tracas que l'on rencontre dans un appartement " +
+      "ou une maison : électricité, peinture, aménagement…",
     provisional: false,
     photoAlt: "My Name",
   },
@@ -473,7 +477,10 @@ const EN: Messages = {
       "An engineer at Amadeus, I held technical and managerial responsibilities within " +
       "international teams. I helped solve complex challenges, mentored and trained many " +
       "colleagues, and fostered a spirit of mutual support, knowledge sharing, and " +
-      "collective success.",
+      "collective success. I'm also very hands-on, someone who loves solving the little " +
+      "problems of everyday life. I really enjoy helping people who struggle with " +
+      "computers, as well as with the everyday snags you run into around an apartment or " +
+      "a house: electricity, painting, home arrangement…",
     provisional: false,
     photoAlt: "My Name",
   },
